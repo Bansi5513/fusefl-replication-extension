@@ -2,7 +2,11 @@
 
 **Replication and Extension of FuseFL: Demystifying Faulty Code with LLM Step-by-Step Reasoning for Explainable Fault Localization**
 
-Bansi Patel, Nishi Shah
+## Publication
+This repository accompanies the peer-reviewed paper:
+
+Patel, B., Shah, N., and Rahim, M. A. B. U. (2026). Replication and Extension of FuseFL: Demystifying Faulty Code with LLM Step-by-Step Reasoning for Explainable Fault Localization. In Proceedings of the 21st International Conference on Software Technologies (ICSOFT), Volume 1, pages 565-572. SciTePress. DOI: 10.5220/0015204200004088
+Link: https://www.scitepress.org/Link.aspx?doi=10.5220/0015204200004088
 
 ---
 
@@ -103,3 +107,14 @@ This work replicates and extends:
 The pre-stored FuseFL prompt files and GPT-3.5 result files used as baselines are from the original FuseFL replication package.
 
 ---
+
+## Citation
+@inproceedings{patel2026fusefl,
+  author    = {Patel, Bansi and Shah, Nishi and Rahim, Muhammad Abdul Basit Ur},
+  title     = {Replication and Extension of FuseFL: Demystifying Faulty Code with LLM Step-by-Step Reasoning for Explainable Fault Localization},
+  booktitle = {Proceedings of the 21st International Conference on Software Technologies (ICSOFT)},
+  year      = {2026},
+  pages     = {565--572},
+  publisher = {SciTePress},
+  doi       = {10.5220/0015204200004088}
+}
